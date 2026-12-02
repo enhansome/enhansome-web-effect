@@ -21,7 +21,7 @@
                 "open_issues": 7,
                 "owner": "briangonzalez",
                 "repo": "jquery.adaptive-backgrounds.js",
-                "stars": 6474,
+                "stars": 6473,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:23:14.260Z"
@@ -329,7 +329,7 @@
                 "open_issues": 19,
                 "owner": "tholman",
                 "repo": "cursor-effects",
-                "stars": 4105,
+                "stars": 4106,
                 "topics": [
                   "90s",
                   "canvas",
@@ -581,7 +581,7 @@
                 "open_issues": 10,
                 "owner": "soulwire",
                 "repo": "Makisu",
-                "stars": 1516,
+                "stars": 1515,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:23:14.260Z"
@@ -1737,7 +1737,7 @@
                 "open_issues": 3,
                 "owner": "bijection",
                 "repo": "smoke.js",
-                "stars": 277,
+                "stars": 278,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:23:14.260Z"
@@ -1779,7 +1779,7 @@
                 "open_issues": 1,
                 "owner": "JefersonLucas",
                 "repo": "the-matrix-effect",
-                "stars": 156,
+                "stars": 155,
                 "topics": [
                   "canvas",
                   "canvas-2d-context",
@@ -2691,7 +2691,7 @@
                 "open_issues": 8,
                 "owner": "lcdsantos",
                 "repo": "jquery-drawsvg",
-                "stars": 766,
+                "stars": 765,
                 "topics": [
                   "animation",
                   "jquery",
@@ -3050,7 +3050,7 @@
                 "id": 164105898,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-10-17T16:58:29Z",
+                "last_commit": "2026-12-02T15:32:57Z",
                 "open_issues": 7,
                 "owner": "filipedeschamps",
                 "repo": "doom-fire-algorithm",
@@ -3439,7 +3439,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T12:42:20.287Z",
+    "last_updated": "2026-12-02T18:52:42.896Z",
     "original_repository_info": {
       "archived": false,
       "description": "A series of exquisite and compact web page cool effects",
